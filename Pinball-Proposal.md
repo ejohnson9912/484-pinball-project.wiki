@@ -9,7 +9,7 @@ To give the gameplay variation we intend to add a hard mode where if a ship is h
 Included below is a photo of the basic visual design.
 
 To show the individual parts we intend to work on, a Gaant chart is included below:
-![PDF of the Gaant chart being used](https://github.com/ejohnson9912/484-pinball-project/blob/main/484_Pinball_Battleship_Gaant.pdf)
+https://github.com/ejohnson9912/484-pinball-project/blob/main/484_Pinball_Battleship_Gaant.pdf
 
 Original sketch of the pinball machine:
 ![uhhh its like a photo of a pinball design](https://github.com/ejohnson9912/484-pinball-project/blob/main/IMG_9233.jpg?raw=true)
