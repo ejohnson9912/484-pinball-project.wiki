@@ -8,15 +8,9 @@ To give the gameplay variation we intend to add a hard mode where if a ship is h
 
 Included below is a photo of the basic visual design.
 
-### Individual Portions
+To show the individual parts we intend to work on, a Gaant chart is included below:
+![PDF of the Gaant chart being used]()
 
-Mika Burmester - Rail & Ships
-
-Erik Johnson - Scoreboard & Sound
-
-Sam Asebrook - Cannon & Visual Design
-
-Ryan Campbell - Mode Selections & Ships 
-
+Original sketch of the pinball machine:
 ![uhhh its like a photo of a pinball design](https://github.com/ejohnson9912/484-pinball-project/blob/main/IMG_9233.jpg?raw=true)
 
