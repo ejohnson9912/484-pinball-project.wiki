@@ -24,7 +24,7 @@ To hold the solenoids in place, the frame of the pinball machine is used to prov
 
 # Demo
 
-This ![video]() shows the flipper system in action.
+This ![video](https://youtu.be/O8-SDnDbmb4) shows the flipper system in action.
 
 
 
