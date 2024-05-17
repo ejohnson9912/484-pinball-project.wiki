@@ -310,10 +310,6 @@ Our largest issue with our design is the sensitivity of the limit switches. As t
 
 ## Optimizations Made
 
-### Scoring System
-
-Throughout the coding and development process, a few optimizations were made to better allow the code to do its job, which also results in a more positive player experience.
-
 #### Score Calculation and Printing
 
 In early pushes, there were two issues with scores. First, there was a bug that resulted in the high score not always being properly displayed. Second, there was an uber-inflation of scores that was occurring. The bug was fixed in a two-step method. First, a function was generated to scroll text from right to left across the screen so that longer numbers could be properly displayed for the user:
