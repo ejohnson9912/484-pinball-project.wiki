@@ -353,3 +353,25 @@ The uber-inflated scores were dealt with by reducing the ratio of seconds spent 
 Originally, this system was coded to utilize LCD I2C to display information. We kept running into an issue when connecting the scoring system to the Arduino Mega that controls the entire system that the screen would not always be able to fully display information. This was the result of a voltage issue, so we changed the hardware and the code from LCD I2C to Adafruit SSD1306 OLED panels. This resulted in an ability to display whatever information necessary and not have to stress voltage constraints within the system.
 
 [Playtest Video](https://youtu.be/O8-SDnDbmb4)
+
+## Price
+
+This device required the purchase of several items to be able to develop a fully working system. A list of these prices is included below, with some rough estimates for certain items.
+
+Pinbox 3000 - $50
+Arduino Mega - $50
+Limit Switches - $10
+OLED - $4
+RGB - $5
+Solenoids - $5.40
+Solenoid Buttons - $36
+Solenoid Battery - $33
+Solenoid Pins - $1
+12V to 5V converter - $4.50 
+LEDs - $1
+3D printing filament - $1
+Breadboards - $5
+Wires and resistors - $1
+Piezo Buzzer - $0.25
+
+Total Price - $107.25
