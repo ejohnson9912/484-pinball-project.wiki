@@ -14,4 +14,8 @@ To detect the end of the game, a limit switch was placed in the landing location
 
 # Wiring to the Arduino
 
-To be able to connect all of my parts to the pinball machine, an Arduino Mega was used to be able to control all parts of the system excluding the solenoids. A breadboard was used to efficiently connect all of the neccessary wiring to the Arduino.
+To be able to connect all of my parts to the pinball machine, an Arduino Mega was used to be able to control all parts of the system excluding the solenoids. The wires for the game start switch, game end switch, LEDs, and battleship switches were wired through the body of the pinball machine. A breadboard was used to efficiently connect all of the necessary wiring to the Arduino. 
+
+![image](https://github.com/ejohnson9912/484-pinball-project/blob/main/img/InsideWiring.jpg?raw=true)
+
+![image](https://github.com/ejohnson9912/484-pinball-project/assets/79662351/bed5967a-37c3-42ab-bb40-f415ffc20efb)
