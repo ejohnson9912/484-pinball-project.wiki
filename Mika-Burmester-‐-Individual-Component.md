@@ -22,5 +22,9 @@ To hold the solenoids in place, the frame of the pinball machine is used to prov
 
 ![Finished assembly](https://github.com/ejohnson9912/484-pinball-project/blob/main/img/flipper_finished.jpg)
 
+# Demo
+
+This ![video]() shows the flipper system in action.
+
 
 
