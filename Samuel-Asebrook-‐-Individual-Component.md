@@ -1,0 +1,1 @@
+Samuel Asebrook's [Wiki](https://github.com/SamuelAse118/ECE484_S24_Final-Individual-Project.wiki.git) for his individual component contribution to this project can be found at the attached link.
