@@ -356,7 +356,7 @@ Originally, this system was coded to utilize LCD I2C to display information. We 
 
 This device required the purchase of several items to be able to develop a fully working system. A list of these prices is included below, with some rough estimates for certain items.
 
-Pinbox 3000 - $50
+Pinbox 3000 - $50 <br>
 Arduino Mega - $50
 Limit Switches - $10
 OLED - $4
