@@ -8,6 +8,6 @@ For my portion of the project, I was responsible for the implementation of the b
 
 To be able to detect the start of the game, a limit switch was attached to the launcher via a rubber band. When the launcher is pulled back, the rubber band pulls against the switch to actuate it. This actuation is used to start the scorekeeping of the game.
 
-#Game end
+# Game end
 
 To detect the end of the game, a limit switch was placed in the landing location of the pinball. By attaching a cardboard panel to the arm of the switch, the entire landing area for the pinball was covered.
