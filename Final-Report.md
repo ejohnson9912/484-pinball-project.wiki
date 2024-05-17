@@ -357,19 +357,19 @@ Originally, this system was coded to utilize LCD I2C to display information. We 
 This device required the purchase of several items to be able to develop a fully working system. A list of these prices is included below, with some rough estimates for certain items.
 
 Pinbox 3000 - $50 <br>
-Arduino Mega - $50
-Limit Switches - $10
-OLED - $4
-RGB - $5
-Solenoids - $5.40
-Solenoid Buttons - $36
-Solenoid Battery - $33
-Solenoid Pins - $1
-12V to 5V converter - $4.50 
-LEDs - $1
-3D printing filament - $1
-Breadboards - $5
-Wires and resistors - $1
-Piezo Buzzer - $0.25
-
+Arduino Mega - $50  <br>
+Limit Switches - $10  <br>
+OLED - $4  <br>
+RGB - $5  <br>
+Solenoids - $5.40  <br>
+Solenoid Buttons - $36  <br>
+Solenoid Battery - $33  <br>
+Solenoid Pins - $1  <br>
+12V to 5V converter - $4.50  <br>
+LEDs - $1  <br>
+3D printing filament - $1  <br>
+Breadboards - $5  <br>
+Wires and resistors - $1  <br>
+Piezo Buzzer - $0.25  <br>
+ <br>
 Total Price - $107.25
