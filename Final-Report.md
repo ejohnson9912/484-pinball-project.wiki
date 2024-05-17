@@ -304,8 +304,6 @@ This alternation continues until each obstacle has been collided with four times
 
 Once the game is terminated, the score from the time spent playing is added to the score accumulated from colliding with obstacles in the play field.
 
-## Game-Play Logic
-
 ## Issues Experienced
 
 Our largest issue with our design is the sensitivity of the limit switches. As the pinball itself is very light, it can often be difficult for the pinball to actuate the limit switches corresponding to the battleships and game ending limit switch. This led to some hits not being detected and factored into the score, and the game not ending when the pinball falls down. We attempted to offset this by adding rubber bands to the limit switches to make them more sensitive, which did help some, but not enough to guarantee a detection with each hit.
