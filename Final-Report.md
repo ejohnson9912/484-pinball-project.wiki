@@ -374,4 +374,4 @@ Breadboards - $5  <br>
 Wires and resistors - $1  <br>
 Piezo Buzzer - $0.25  <br>
  <br>
-Total Price - $207.25
+Total Price - $207.15
