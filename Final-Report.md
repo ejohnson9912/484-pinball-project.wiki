@@ -36,7 +36,9 @@ OLED panels were utilized in the final implementation instead of the prototyped 
 
 ### Flippers
 
-To electrify the flippers, we used two 12V solenoids. To actuate the solenoids, buttons are attached to the sides of the box that a user can press. Since the solenoids require a high current draw, they are attached to a 12V battery that can provide up to 5 Amps of current.
+To electrify the flippers, we used two 12V solenoids. To actuate the solenoids, buttons are attached to the sides of the box that a user can press. Since the solenoids require a high current draw, they are attached to a 12V battery that can provide up to 5 Amps of current. The image below shows the final assembly of the solenoids and switches used to power the flippers.
+
+![Flipper assembly](https://github.com/ejohnson9912/484-pinball-project/blob/main/img/flipper_finished.jpg)
 
 ### Final Hardware Design
 
