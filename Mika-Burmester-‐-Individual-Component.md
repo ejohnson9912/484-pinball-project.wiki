@@ -12,15 +12,15 @@ To electrify the flippers, I purchased two 12V solenoids and two arcade buttons.
 
 To finish the design, I integrated it into the pinball machine. To do this, I removed the hand levers for the flippers and replaced them with solenoids. To mount the buttons, I created a hole in the left and right side of the machine. The image below shows the components installed in the machine.
 
-![Components in machine](url!!!)
+![Components in machine](https://github.com/ejohnson9912/484-pinball-project/blob/main/img/flipper_design.jpg)
 
 To connect the solenoids to the flippers, I attached a short metal rod to the solenoids perpendicular to the direction of actuation. These rods pass through a hole on the flipper to actuate it. The image below shows how the solenoids are attached to the flippers. 
 
-![Connecting solenoids to flippers](url!!!)
+![Connecting solenoids to flippers](https://github.com/ejohnson9912/484-pinball-project/blob/main/img/flipper_connection.jpg)
 
 To hold the solenoids in place, the frame of the pinball machine is used to provide a friction fit. The image below shows the finished assembly with the friction fitted solenoid.
 
-![Finished assembly](url!!!)
+![Finished assembly](https://github.com/ejohnson9912/484-pinball-project/blob/main/img/flipper_finished.jpg)
 
 
 
