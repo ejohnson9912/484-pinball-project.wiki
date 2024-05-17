@@ -34,6 +34,10 @@ LCD I2C was utilized via 5V, SDA, and SCL supplied from the Arduino Mega to disp
 
 OLED panels were utilized in the final implementation instead of the prototyped LCD I2C component due to voltage restrictions. The brightness of the LCD I2C was strongly reliant on the amount of voltage it had access to, and since the screen shared a voltage with other components in the system the brightness, contrast, and clarity of the screen would fluctuate depending on how many facets of the system were active at a given time. To circumvent this issue, OLED panels were implemented, which resulted in independent color, brightness, and clarity control on the same 5V, SDA, SCL supplied by the Arduino Mega. All that needed changed was simple syntax and the address of the screen, details regarding such can be found later in this Wiki.
 
+### Flippers
+
+To electrify the flippers, we used two 12V solenoids. To actuate the solenoids, buttons are attached to the sides of the box that a user can press. Since the solenoids require a high current draw, they are attached to a 12V battery that can provide up to 5 Amps of current.
+
 ### Final Hardware Design
 
 The final hardware design is shown in the following images. These show the completed design, the wiring of the design, and how the solenoids are attached to the flippers.
