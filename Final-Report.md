@@ -302,3 +302,5 @@ The uber-inflated scores were dealt with by reducing the ratio of seconds spent 
 #### Screen Types
 
 Originally, this system was coded to utilize LCD I2C to display information. We kept running into an issue when connecting the scoring system to the Arduino Mega that controls the entire system that the screen would not always be able to fully display information. This was the result of a voltage issue, so we changed the hardware and the code from LCD I2C to Adafruit SSD1306 OLED panels. This resulted in an ability to display whatever information necessary and not have to stress voltage constraints within the system.
+
+[Playtest Video](https://youtu.be/O8-SDnDbmb4)
