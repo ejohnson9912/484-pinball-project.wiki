@@ -357,8 +357,8 @@ Arduino Mega - $50  <br>
 Limit Switches - $10  <br>
 OLED - $4  <br>
 RGB - $5  <br>
-Solenoids - $5.40  <br>
-Solenoid Buttons - $36  <br>
+Solenoid Buttons - $5.40  <br>
+Solenoids - $36  <br>
 Solenoid Battery - $33  <br>
 Solenoid Pins - $1  <br>
 12V to 5V converter - $4.50  <br>
@@ -368,4 +368,4 @@ Breadboards - $5  <br>
 Wires and resistors - $1  <br>
 Piezo Buzzer - $0.25  <br>
  <br>
-Total Price - $107.25
+Total Price - $207.25
