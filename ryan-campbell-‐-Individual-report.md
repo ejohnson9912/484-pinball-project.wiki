@@ -11,3 +11,7 @@ To be able to detect the start of the game, a limit switch was attached to the l
 # Game End
 
 To detect the end of the game, a limit switch was placed in the landing location of the pinball. By attaching a cardboard panel to the arm of the switch, the entire landing area for the pinball was covered. This switch was secured to the machine with a securing pin in the same fashion as the battleships.
+
+# Wiring to the Arduino
+
+To be able to connect all of my parts to the pinball machine, an Arduino Mega was used to be able to control all parts of the system excluding the solenoids. A breadboard was used to efficiently connect all of the neccessary wiring to the Arduino.
